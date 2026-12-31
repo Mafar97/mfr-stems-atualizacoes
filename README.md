@@ -18,7 +18,10 @@ Ponha na mesma pasta o `MFR-Stems.exe`, da pasta mais nova em `versoes`, e o `li
    Ele começa junto com a música e entra também no **Salvar mix**. Soltar na barra de cima abre como música nova.
 6. **Editar** abre as ferramentas para mover, dividir, apagar, copiar e colar trechos, fazer fades e mudar o tom de cada faixa
    ou da música toda. Tudo pode ser desfeito, e os arquivos das faixas não mudam: use **Salvar mix** para guardar o resultado.
-   As edições não ficam guardadas quando o programa fecha.
+7. Na pasta das faixas fica um arquivo com o nome da música e final `.mfr`. Solte esse arquivo no programa (ou a pasta) e a
+   música abre já separada, com as faixas extras, os volumes e as edições. Ele se atualiza sozinho. Se levar a música para
+   outro lugar, leve a pasta inteira.
+8. Soltar de novo uma música que já foi separada abre o resultado salvo. Para refazer com outro modelo, use **Separar de novo**.
 
 A divisão extra vai pela posição no estéreo, sem IA. Funciona quando a segunda voz ou as guitarras foram
 mixadas para os lados. Efeitos como reverb também costumam ir para os lados.
