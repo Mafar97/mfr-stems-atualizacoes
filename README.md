@@ -16,6 +16,9 @@ Ponha na mesma pasta o `MFR-Stems.exe`, da pasta mais nova em `versoes`, e o `li
 4. **Dividir mais** cria a pasta `Partes extras`: a voz em centro e lados, os outros em esquerda, centro e direita.
 5. Para juntar outro áudio, arraste o arquivo para cima da música já separada, ou use **+ Faixa**. Cabem até 12 faixas.
    Ele começa junto com a música e entra também no **Salvar mix**. Soltar na barra de cima abre como música nova.
+6. **Editar** abre as ferramentas para mover, dividir, apagar, copiar e colar trechos, fazer fades e mudar o tom de cada faixa
+   ou da música toda. Tudo pode ser desfeito, e os arquivos das faixas não mudam: use **Salvar mix** para guardar o resultado.
+   As edições não ficam guardadas quando o programa fecha.
 
 A divisão extra vai pela posição no estéreo, sem IA. Funciona quando a segunda voz ou as guitarras foram
 mixadas para os lados. Efeitos como reverb também costumam ir para os lados.
