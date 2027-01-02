@@ -31,19 +31,25 @@ Ponha na mesma pasta o `MFR-Stems.exe`, da pasta mais nova em `versoes`, e o `li
 6. O botão de barrinhas ao lado do volume abre o **som da faixa**: graves, médios, agudos, lado e **Limpar sobras**, que abaixa o
    que sobra dos outros instrumentos nas pausas. Vale para ouvir e para o mix salvo.
 7. O botão **100%**, ao lado do tempo, muda a velocidade para estudar, sem mudar o tom.
-8. Para juntar outro áudio, arraste o arquivo para cima da música já separada, ou use **+ Faixa**. Cabem até 16 faixas.
+8. **Aprender** é um método para tocar a música, com a cifra, as teclas do piano e as posições do violão.
+   - **1. Conhecer os acordes**: clique num acorde para ouvir e ver onde vão os dedos.
+   - **2. Treinar devagar**: a música toca a 70% e para em cada acorde. Faça o acorde e aperte Espaço.
+   - **3. Tocar junto**: na velocidade normal. **Repetir trecho** repete a parte difícil.
+   - **Acordes fáceis** troca um acorde como Gsus4 por G. **Teclas** mostra os acordes ou as notas que uma faixa toca.
+   - **Salvar cifra** grava `Cifra.txt` na pasta da música. Os acordes e a letra são achados pelo programa e podem ter erro.
+9. Para juntar outro áudio, arraste o arquivo para cima da música já separada, ou use **+ Faixa**. Cabem até 16 faixas.
    Ele começa junto com a música e entra também no **Salvar mix**. Soltar na barra de cima abre como música nova.
-9. **Editar** abre as ferramentas. Elas valem só para a faixa colorida em uso, ou para todas com **Todas juntas**.
+10. **Editar** abre as ferramentas. Elas valem só para a faixa colorida em uso, ou para todas com **Todas juntas**.
    - Arraste a barra de cima de uma faixa para mover, as pontas para cortar, e as bolinhas para o som entrar ou sair aos poucos.
    - Arraste no meio da onda para selecionar um trecho. Aí dá para apagar, duplicar, copiar, mudar o volume ou repetir.
    - O tom muda de meio em meio tom. A faixa avisa enquanto está mudando.
    - **Mostrar batidas** acha o ritmo da música e põe uma linha em cada batida, mais forte no começo do compasso. Trechos e
      faixas grudam nas linhas quando chegam perto.
    - Tudo pode ser desfeito, e os arquivos das faixas não mudam: use **Salvar mix** para guardar o resultado.
-10. Na pasta das faixas fica um arquivo com o nome da música e final `.mfr`. Solte esse arquivo no programa (ou a pasta) e a
+11. Na pasta das faixas fica um arquivo com o nome da música e final `.mfr`. Solte esse arquivo no programa (ou a pasta) e a
    música abre já separada, com as faixas extras, os volumes, as edições, os acordes e a letra. Ele se atualiza sozinho. Se levar a música para
    outro lugar, leve a pasta inteira.
-11. Soltar de novo uma música que já foi separada abre o resultado salvo. Para refazer com outro modelo, use **Separar de novo**.
+12. Soltar de novo uma música que já foi separada abre o resultado salvo. Para refazer com outro modelo, use **Separar de novo**.
 
 Quando entram partes novas, a faixa de onde elas saíram fica muda, para o som não dobrar. Somando as partes, dá a
 mesma música. Violão, guitarra, piano e teclado saem com sobras de outros instrumentos: é o limite do que existe hoje.
